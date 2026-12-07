@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小雞歷奇 Chicky Adventure｜香港 SSI 潛水考牌課程、潛水旅遊與裝備商城</title>
+  <meta name="description" content="小雞歷奇由專業 SSI 潛水教練團隊主理，提供香港 OWD/AOW 潛水考牌課程、西貢本地 Fun Dive、薄荷島與小琉球海外潛水團、水下推進器體驗及潛水裝備選購。">
+  <link rel="canonical" href="https://www.chickyadventure.com/">
+  <meta property="og:title" content="小雞歷奇 Chicky Adventure｜香港專業潛水教學與潛旅平台">
+  <meta property="og:description" content="香港 SSI 潛水考牌課程（OWD/AOW）、西貢 Fun Dive、海外潛水團與潛水裝備商城。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.chickyadventure.com/">
+  <meta property="og:image" content="https://drive.google.com/thumbnail?id=1yuWxuZSvIapLoE42yP3xt7xXlCkJMkkk&sz=w500">
+  <link rel="icon" href="https://drive.google.com/thumbnail?id=1yuWxuZSvIapLoE42yP3xt7xXlCkJMkkk&sz=w500">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsActivityLocation", "name": "小雞歷奇 Chicky Adventure", "url": "https://www.chickyadventure.com", "logo": "https://drive.google.com/thumbnail?id=1yuWxuZSvIapLoE42yP3xt7xXlCkJMkkk&sz=w500", "telephone": "+852-6014-7893", "address": {"@type": "PostalAddress", "addressLocality": "Hong Kong", "addressCountry": "HK"}, "description": "香港 SSI 專業潛水教學、OWD/AOW 考牌課程、西貢本地 Fun Dive、海外潛水旅遊與潛水裝備選購平台。"}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Noto+Sans+HK:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <style>
+    :root { --primary-dark: #0A2540; --primary-blue: #0077B6; --accent-cyan: #00B4D8; --accent-yellow: #FFB703; --bg-light: #F4F9F9; --text-main: #333333; }
+    body { background-color: var(--bg-light); font-family: 'Montserrat', 'Noto Sans HK', sans-serif; color: var(--text-main); }
+    .page-section, .member-tab-content { display: none; animation: fadeIn 0.35s ease-in-out; }
+    .page-section.active, .member-tab-content.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .navbar { background-color: rgba(10, 37, 64, 0.95) !important; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+    .navbar-brand { display: flex; align-items: center; font-weight: 700; font-size: 1.4rem; letter-spacing: 1px; }
+    .navbar-brand img { height: 45px; border-radius: 8px; margin-right: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+    .nav-link { font-weight: 500; transition: color 0.3s; }
+    .nav-link:hover, .nav-link.active { color: var(--accent-cyan) !important; font-weight: 700; }
+    .nav-scroller { overflow-x: auto; overflow-y: hidden; white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    .nav-scroller::-webkit-scrollbar { display: none; }
+    @media (min-width: 992px) { .nav-menu-container { flex: 1; margin-left: 30px; margin-right: 20px; } }
+    @media (max-width: 991px) { .nav-menu-container { width: 100%; order: 3; margin-top: 12px; padding-bottom: 6px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 12px; } }
+    .carousel-inner { border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    .carousel-item img { aspect-ratio: 16 / 10 !important; object-fit: cover !important; width: 100% !important; height: auto !important; border-radius: 20px; }
+    .section-title { font-weight: 700; color: var(--primary-dark); position: relative; display: inline-block; margin-bottom: 1.8rem; }
+    .section-title::after { content: ''; position: absolute; width: 60%; height: 4px; background: var(--accent-cyan); bottom: -10px; left: 0; border-radius: 2px; }
+    .hover-card { transition: all 0.3s ease; border: none !important; border-radius: 16px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); background: #fff; }
+    .hover-card:hover { transform: translateY(-6px); box-shadow: 0 15px 30px rgba(0,0,0,0.12); }
+    .btn-primary { background: linear-gradient(135deg, var(--primary-blue), var(--accent-cyan)); border: none; font-weight: 600; box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3); }
+    .btn-warning { background-color: var(--accent-yellow); border: none; color: #fff; }
+    .floating-socials { position: fixed; bottom: 32px; right: 20px; z-index: 9999; display: flex; flex-direction: column; gap: 14px; }
+    .floating-socials a { display: flex; align-items: center; justify-content: center; width: 54px; height: 54px; border-radius: 50%; color: white; font-size: 26px; box-shadow: 0 8px 20px rgba(0,0,0,0.2); text-decoration: none; }
+    .btn-wa { background-color: #25D366; }
+    .btn-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+    .badge-cart { background-color: var(--accent-yellow) !important; color: #000; }
+  </style>
+</head>
+<body>
+  <div class="floating-socials">
+    <a href="https://wa.me/85260147893" target="_blank" class="btn-wa" title="WhatsApp 我們"><i class="bi bi-whatsapp"></i></a>
+    <a href="https://www.instagram.com/adventure.chicky/" target="_blank" class="btn-ig" title="Instagram"><i class="bi bi-instagram"></i></a>
+  </div>
+
+  <nav class="navbar navbar-dark bg-dark sticky-top p-0">
+    <div class="container d-flex flex-wrap align-items-center py-2">
+      <a class="navbar-brand m-0" href="/" onclick="showPage('page-home'); return false;">
+        <img src="https://drive.google.com/thumbnail?id=1yuWxuZSvIapLoE42yP3xt7xXlCkJMkkk&sz=w500" alt="小雞歷奇 Logo"> 小雞歷奇
+      </a>
+      <div class="d-flex align-items-center gap-2 order-2 order-lg-3 ms-auto">
+        <a class="nav-link text-white fw-bold d-flex align-items-center bg-white bg-opacity-10 px-3 py-2 rounded-pill" href="#" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+          <i class="bi bi-cart3 fs-5"></i> <span id="cart-count" class="badge badge-cart rounded-pill ms-2">0</span>
+        </a>
+        <button class="btn btn-warning rounded-pill px-3 py-2 fw-bold d-flex align-items-center" id="nav-member" onclick="showPage('page-member')">
+          <i class="bi bi-person-circle fs-5"></i> <span id="nav-member-text" class="d-none d-md-inline ms-1">登入/註冊</span>
+        </button>
+      </div>
+      <div class="nav-menu-container nav-scroller order-3 order-lg-2">
+        <ul class="navbar-nav flex-row gap-3 gap-lg-4 px-1 px-lg-0 align-items-center">
+          <li class="nav-item"><a class="nav-link active text-nowrap" id="nav-home" href="/" onclick="showPage('page-home'); return false;">首頁</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" id="nav-article" href="/article/">潛水小學堂</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" id="nav-event" href="#event" onclick="showPage('page-event'); return false;">活動與課程</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" id="nav-course-pkg" href="#courses" onclick="showPage('page-course-pkg'); return false;">潛水套票</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" id="nav-wish" href="#wish" onclick="showPage('page-wish'); return false;">許願池</a></li>
+          <li class="nav-item"><a class="nav-link text-nowrap" id="nav-shop" href="#shop" onclick="showPage('page-shop'); return false;">潛水商城</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div id="loading-spinner" class="text-center my-5" style="display:flex; flex-direction:column; align-items:center; min-height: 45vh; justify-content: center;">
+    <div class="spinner-border" style="color: var(--accent-cyan); width: 3rem; height: 3rem;" role="status"></div>
+    <h5 class="mt-3 text-muted fw-bold" id="loading-text">正在潛入深海讀取最新課程與活動...</h5>
+    <a class="btn btn-outline-primary rounded-pill mt-3 px-4" id="loading-close-btn" style="display:none;" href="/">返回小雞歷奇首頁</a>
+  </div>
+
+  <main class="container mt-4 mb-5" id="main-content-wrapper" style="display:none;">
+    <div id="page-home" class="page-section active">
+      <div id="adCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-inner" id="carousel-inner-container"></div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#adCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+        <button class="carousel-control-next" type="button" data-bs-target="#adCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-end mb-3">
+        <h2 class="h3 section-title mb-0"><i class="bi bi-award-fill text-primary me-2"></i>熱門 SSI 潛水課程與套票</h2>
+        <button class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-bold" onclick="showPage(\'page-course-pkg\')">查看全部 <i class="bi bi-arrow-right"></i></button>
+      </div>
+      <div class="row g-4 mb-5" id="home-courses-container"></div>
+
+      <div class="d-flex justify-content-between align-items-end mb-3">
+        <h2 class="h3 section-title mb-0"><i class="bi bi-calendar2-check-fill text-info me-2"></i>即將出發潛旅與活動</h2>
+        <button class="btn btn-sm btn-outline-primary rounded-pill px-3 fw-bold" onclick="showPage('page-event')">查看全部 <i class="bi bi-arrow-right"></i></button>
+      </div>
+      <div class="mb-5" id="home-events-container"></div>
+
+      <div class="d-flex justify-content-between align-items-end mb-3">
+        <h2 class="h3 section-title mb-0"><i class="bi bi-book-half text-success me-2"></i>潛水小學堂精選攻略</h2>
+        <a class="btn btn-sm btn-outline-success rounded-pill px-3 fw-bold" href="/article/">全部 9 篇攻略 <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row g-4 mb-5">
+          <div class="col-md-4"><a href="/article/can-non-swimmers-scuba-dive-dsd-vs-owd-guide/" class="card hover-card h-100 text-decoration-none text-reset overflow-hidden"><img src="https://drive.google.com/thumbnail?id=1xxDRQLx2eHbgvMwf4A0mTYe26vQ3y7p6&sz=w1000" style="aspect-ratio:16/10;object-fit:cover;" alt="【唔識游水可以潛水嗎？】旱鴨子必睇！體驗潛水 (DSD) vs 考潛水牌 3 大常見迷思解答" loading="lazy"><div class="card-body p-3"><span class="badge bg-info text-dark mb-2">潛水冷知識</span><h4 class="h6 fw-bold text-dark mb-0">【唔識游水可以潛水嗎？】旱鴨子必睇！體驗潛水 (DSD) vs 考潛水牌 3 大常見迷思解答</h4></div></a></div>
+          <div class="col-md-4"><a href="/article/ssi-aow-advanced-open-water-vs-specialty-diver-upgrade/" class="card hover-card h-100 text-decoration-none text-reset overflow-hidden"><img src="https://drive.google.com/thumbnail?id=1ybReRcrR9UF1uXv_6N-5leWRNStPhqcV&sz=w1000" style="aspect-ratio:16/10;object-fit:cover;" alt="【潛水進階指南】OWD 畢業後點算？SSI AOW 與 Advanced Specialty Diver 升級大解密" loading="lazy"><div class="card-body p-3"><span class="badge bg-info text-dark mb-2">考牌攻略</span><h4 class="h6 fw-bold text-dark mb-0">【潛水進階指南】OWD 畢業後點算？SSI AOW 與 Advanced Specialty Diver 升級大解密</h4></div></a></div>
+          <div class="col-md-4"><a href="/article/marine-life-trivia-clownfish-parrotfish-hong-kong-diving/" class="card hover-card h-100 text-decoration-none text-reset overflow-hidden"><img src="https://drive.google.com/thumbnail?id=1hGfuFeNL5k-qUe15nfm4k6qG5QbrSryU&sz=w1000" style="aspect-ratio:16/10;object-fit:cover;" alt="【潛水冷知識】小丑魚 Nemo 原來會變性？盤點 3 個顛覆認知的海洋生物奇事" loading="lazy"><div class="card-body p-3"><span class="badge bg-info text-dark mb-2">潛水冷知識</span><h4 class="h6 fw-bold text-dark mb-0">【潛水冷知識】小丑魚 Nemo 原來會變性？盤點 3 個顛覆認知的海洋生物奇事</h4></div></a></div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-end mb-3">
+        <h2 class="h3 section-title mb-0"><i class="bi bi-star-fill text-warning me-2"></i>熱門許願池 Top 10</h2>
+        <button class="btn btn-sm btn-outline-warning rounded-pill px-3 fw-bold text-dark" onclick="showPage('page-wish')">前往許願 <i class="bi bi-arrow-right"></i></button>
+      </div>
+      <div class="row g-4" id="top-wishes-container"></div>
+    </div>
+
+    <div id="page-event" class="page-section"><h1 class="h2 section-title">即將舉行的活動與課程</h1><div id="events-container"></div></div>
+    <div id="page-course-pkg" class="page-section"><h1 class="h2 section-title">專業潛水課程及套票總覽</h1><div class="row g-4" id="course-pkg-container"></div></div>
+    <div id="page-wish" class="page-section">
+      <div class="d-flex justify-content-between align-items-end mb-4">
+        <h1 class="h2 section-title mb-0">所有許願池</h1>
+        <button class="btn btn-warning rounded-pill fw-bold px-4 shadow-sm" onclick="openWishModal()"><i class="bi bi-magic me-1"></i>提出新願望</button>
+      </div>
+      <div class="row g-4" id="all-wishes-container"></div>
+    </div>
+    <div id="page-shop" class="page-section"><h1 class="h2 section-title">潛水裝備商城</h1><div class="row g-4" id="products-container"></div></div>
+
+    <div id="page-member" class="page-section">
+      <div id="auth-section" class="row justify-content-center">
+        <div class="col-md-5">
+          <div class="card hover-card p-4 mt-4">
+            <div class="text-center mb-4">
+              <img src="https://drive.google.com/thumbnail?id=1yuWxuZSvIapLoE42yP3xt7xXlCkJMkkk&sz=w500" style="height: 60px; border-radius: 8px;" class="mb-3" alt="小雞歷奇">
+              <h4 class="fw-bold" id="auth-title">歡迎回來，潛水員！</h4>
+              <p class="text-muted small">登入以管理您的課程與裝備</p>
+            </div>
+            <form id="auth-form" onsubmit="event.preventDefault(); handleAuth();">
+              <div class="mb-3"><label class="form-label fw-semibold text-muted small">電話號碼</label><input type="text" class="form-control bg-light" id="auth-phone" autocapitalize="none" autocorrect="off" spellcheck="false" required></div>
+              <div class="mb-3"><label class="form-label fw-semibold text-muted small">密碼</label><input type="password" class="form-control bg-light" id="auth-password" autocapitalize="none" autocorrect="off" spellcheck="false" required></div>
+              <div id="login-extra" class="text-end mb-4"><a href="#" class="small text-decoration-none" onclick="forgotModal.show(); return false;">忘記密碼？</a></div>
+              <div id="register-fields" style="display:none;">
+                <hr class="my-4">
+                <div class="mb-3"><label class="small text-muted fw-bold">姓名</label><input type="text" class="form-control bg-light" id="auth-name" autocapitalize="none"></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">出生日期</label><input type="date" class="form-control bg-light" id="auth-dob"></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">Email</label><input type="email" class="form-control bg-light" id="auth-email" autocapitalize="none" autocorrect="off" spellcheck="false"></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">性別</label><select class="form-select bg-light" id="auth-sex"><option value="Male">男</option><option value="Female">女</option></select></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">加入目的 (可多選)</label><div id="aim-checkboxes" class="border p-3 rounded bg-light"></div></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">潛水等級</label><select class="form-select bg-light" id="auth-level" onchange="toggleCertUpload('auth-level', 'cert-upload-div')"><option value="沒有牌照">沒有牌照</option><option value="Open Water Diver">Open Water Diver</option><option value="Advanced Open Water Diver">Advanced Open Water Diver</option><option value="Rescue Diver">Rescue Diver</option><option value="Divemaster">Divemaster</option><option value="Instructor or above">Instructor or above</option></select></div>
+                <div class="mb-3"><label class="small text-muted fw-bold">潛水日誌數量 (Log數)</label><input type="number" class="form-control bg-light" id="auth-log" value="0"></div>
+                <div class="mb-3 p-3 bg-white border border-info rounded" id="cert-upload-div" style="display:none;"><label class="text-info fw-bold small mb-2">上傳證件圖片核實</label><input type="file" class="form-control form-control-sm" id="auth-cert" accept="image/*"></div>
+              </div>
+              <button type="submit" class="btn btn-primary rounded-pill w-100 py-2 fs-5" id="auth-submit-btn">登入</button>
+              <div class="text-center mt-3"><span class="text-muted small">還不是會員？</span> <a href="#" class="text-decoration-none fw-bold" onclick="toggleAuthMode(); return false;" id="auth-toggle-btn">立即註冊</a></div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div id="logged-in-section" style="display:none;">
+        <div class="d-flex justify-content-between align-items-center mb-4 bg-white p-4 rounded-4 shadow-sm">
+          <h2 class="mb-0 fw-bold">你好，<span id="display-user-name" style="color: var(--primary-blue);"></span> <span id="display-user-status" class="badge fs-6 ms-2 align-middle"></span></h2>
+          <button class="btn btn-outline-danger rounded-pill px-4" onclick="logoutUser()"><i class="bi bi-box-arrow-right"></i> 登出</button>
+        </div>
+        <div class="row">
+          <div class="col-md-3 mb-4">
+            <div class="list-group shadow-sm" style="border-radius: 16px; overflow:hidden;">
+              <button class="list-group-item list-group-item-action active py-3 fw-bold" data-tab="tab-profile" onclick="switchTab('tab-profile')"><i class="bi bi-person me-2"></i>我的資料</button>
+              <button class="list-group-item list-group-item-action py-3 fw-bold" data-tab="tab-buddies" onclick="switchTab('tab-buddies')"><i class="bi bi-people me-2"></i>我的潛伴</button>
+              <button class="list-group-item list-group-item-action py-3 fw-bold" data-tab="tab-orders" onclick="switchTab('tab-orders')"><i class="bi bi-receipt me-2"></i>我的訂單</button>
+            </div>
+          </div>
+          <div class="col-md-9">
+            <div id="tab-profile" class="member-tab-content active"><div class="card hover-card"><div class="card-header bg-white border-bottom-0 pt-4 pb-0"><h4 class="fw-bold">個人資料更新</h4></div><div class="card-body"><form onsubmit="event.preventDefault(); updateProfile();"><div class="mb-3"><label class="small text-muted fw-bold">姓名</label><input type="text" id="profile-name" class="form-control bg-light" autocapitalize="none" required></div><div class="mb-3"><label class="small text-muted fw-bold">Email</label><input type="email" id="profile-email" class="form-control bg-light" autocapitalize="none" autocorrect="off" spellcheck="false" required></div><div class="mb-3"><label class="small text-muted fw-bold">潛水等級</label><select id="profile-level" class="form-select bg-light"><option value="沒有牌照">沒有牌照</option><option value="Open Water Diver">Open Water Diver</option><option value="Advanced Open Water Diver">Advanced Open Water Diver</option><option value="Rescue Diver">Rescue Diver</option><option value="Divemaster">Divemaster</option><option value="Instructor or above">Instructor or above</option></select></div><div class="mb-3"><label class="small text-muted fw-bold">潛水日誌數量 (Log數)</label><input type="number" class="form-control bg-light" id="profile-log" required></div><div class="mb-4"><label class="small text-muted fw-bold">更新證件圖片</label><input type="file" id="profile-cert" class="form-control bg-light" accept="image/*"><div id="current-cert-preview" class="mt-2"></div></div><button type="submit" class="btn btn-primary rounded-pill px-5" id="btn-update-profile">儲存修改</button></form></div></div></div>
+            <div id="tab-buddies" class="member-tab-content"><div class="card hover-card"><div class="card-header bg-white border-bottom-0 pt-4 pb-0"><h4 class="fw-bold">我的潛伴管理</h4></div><div class="card-body"><div id="buddies-list-container" class="mb-4"></div><div class="bg-light p-4 rounded-4"><h6><i class="bi bi-person-plus text-primary"></i> 新增潛伴</h6><div class="row g-3"><div class="col-md-4"><input type="text" id="bd-name" class="form-control" placeholder="姓名"></div><div class="col-md-4"><input type="text" id="bd-level" class="form-control" placeholder="等級 (例: OWD)"></div><div class="col-md-4"><input type="file" id="bd-cert" class="form-control" accept="image/*"></div></div><button class="btn btn-primary rounded-pill px-4 mt-3" onclick="addBuddy()" id="btn-add-buddy">加入名單</button></div></div></div></div>
+            <div id="tab-orders" class="member-tab-content"><div class="card hover-card"><div class="card-header bg-white border-bottom-0 pt-4 pb-0"><h4 class="fw-bold">訂單紀錄</h4></div><div class="card-body p-0"><div class="table-responsive"><table class="table table-hover mb-0 align-middle"><thead class="table-light"><tr><th class="ps-4">單號</th><th>項目</th><th>總金額</th><th>狀態</th><th class="pe-4">操作</th></tr></thead><tbody id="user-orders-table"></tbody></table></div></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- 原生 SEO 頁尾（讓 Google 爬蟲即時讀到品牌定位與站內導航） -->
+  <footer class="bg-white border-top py-4 mt-5">
+    <div class="container text-center text-muted small">
+      <p class="fw-bold text-dark mb-1">小雞歷奇 Chicky Adventure｜香港 SSI 專業潛水教學與潛旅平台</p>
+      <p class="mb-2">提供香港 SSI 開放水域潛水員（OWD）、進階潛水員（AOW）考牌課程、西貢本地 Fun Dive、海外潛水旅遊與裝備選購。</p>
+      <div><a href="/article/" class="text-decoration-none me-3">潛水小學堂</a><a href="https://wa.me/85260147893" target="_blank" class="text-decoration-none me-3">WhatsApp 查詢</a><a href="https://www.instagram.com/adventure.chicky/" target="_blank" class="text-decoration-none">Instagram</a></div>
+    </div>
+  </footer>
+
+  <!-- Cart Offcanvas & Modals -->
+  <div class="offcanvas offcanvas-end shadow" tabindex="-1" id="cartOffcanvas" style="border-radius: 20px 0 0 20px;">
+    <div class="offcanvas-header border-bottom"><h5 class="offcanvas-title fw-bold text-primary"><i class="bi bi-cart3 me-2"></i>我的購物車</h5><button type="button" class="btn-close bg-light rounded-circle p-2" data-bs-dismiss="offcanvas"></button></div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cart-items-container" class="flex-grow-1 overflow-auto pe-2"></div>
+      <div class="mt-auto pt-3 border-top bg-white">
+        <div class="mb-3"><label class="form-label text-muted small fw-bold">選擇支付方式：</label><select class="form-select bg-light border-0" id="cart-pay-method" onchange="updateCartFinalTotal()"><option value="FPS" selected>📱 FPS 轉數快 / 現金（享現金優惠價）</option><option value="Stripe">💳 Stripe 信用卡付款（含 5% 手續費）</option></select></div>
+        <div class="d-flex justify-content-between mb-1 small text-success fw-bold"><span>FPS / 現金優惠總計:</span><span id="cart-total-cash">$0</span></div>
+        <div class="d-flex justify-content-between mb-2 small text-muted"><span>Stripe 信用卡總計（含 5% 手續費）:</span><span id="cart-total-promo">$0</span></div>
+        <div class="d-flex justify-content-between mb-3 fs-4 fw-bold text-danger border-top pt-2"><span>應付總額:</span><span id="cart-final-pay">$0</span></div>
+        <button class="btn btn-primary rounded-pill w-100 py-3 fs-5" id="btn-checkout" onclick="checkoutShop()">確認送出訂單</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="bookingModal"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 shadow-lg"><div class="modal-header border-bottom-0"><h4 class="modal-title fw-bold text-primary">確認報名</h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><input type="hidden" id="booking-event-id"><div class="bg-light p-3 rounded-3 mb-3"><h6 class="fw-bold"><i class="bi bi-people text-info me-2"></i>攜帶潛伴同行</h6><div id="booking-buddies-container"></div></div><div class="bg-light p-3 rounded-3 mb-3"><h6 class="fw-bold"><i class="bi bi-backpack me-2 text-warning"></i>附加裝備與服務</h6><div id="booking-addons-container"></div></div><div class="mb-3"><label class="form-label fw-bold small text-muted">選擇支付方式：</label><select class="form-select border-0 bg-light" id="event-pay-method" onchange="calcTotal()"><option value="FPS" selected>📱 FPS 轉數快 / 現金（享現金優惠價）</option><option value="Stripe">💳 Stripe 信用卡付款（含 5% 手續費）</option></select></div><div class="d-flex justify-content-between fs-4 fw-bold border-top pt-3"><span>應付總計:</span> <span id="booking-total-price" class="text-danger">$0</span></div></div><div class="modal-footer border-top-0 pt-0"><button class="btn btn-primary rounded-pill w-100 py-2 fs-5" onclick="submitBooking()" id="btn-submit-booking">建立訂單</button></div></div></div></div>
+  <div class="modal fade" id="paymentLayerModal" data-bs-backdrop="static"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 shadow-lg"><div class="modal-header border-bottom-0"><h5 class="modal-title fw-bold text-success"><i class="bi bi-check-circle-fill me-2"></i>訂單建立成功！</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body text-center"><p class="mb-1 text-muted">訂單編號: <strong id="pay-layer-order" class="text-dark"></strong></p><p class="mb-4 fs-3 fw-bold">應付總額: <span class="text-danger" id="pay-layer-total"></span></p><div id="pay-layer-action" class="p-4 bg-light rounded-4 shadow-sm"></div></div><div class="modal-footer border-top-0"><button class="btn btn-outline-secondary rounded-pill w-100 py-2" data-bs-dismiss="modal" onclick="loadUserDashboard(); showPage('page-member'); switchTab('tab-orders')">稍後再說 / 已完成支付</button></div></div></div></div>
+  <div class="modal fade" id="forgotPwdModal"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0"><div class="modal-header border-bottom-0"><h5 class="fw-bold">忘記密碼</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="mb-3"><label class="small text-muted fw-bold">登記電話號碼</label><input type="text" id="forgot-phone" class="form-control bg-light border-0 py-2" autocapitalize="none" autocorrect="off" spellcheck="false" required></div></div><div class="modal-footer border-top-0"><button class="btn btn-primary rounded-pill w-100" id="btn-forgot" onclick="submitForgotPassword()">發送臨時密碼</button></div></div></div></div>
+  <div class="modal fade" id="wishModal"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 shadow-lg"><div class="modal-header border-bottom-0 bg-light rounded-top-4"><h5 class="fw-bold text-primary"><i class="bi bi-magic me-2"></i>提出新願望</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body pt-4"><div class="mb-3"><label class="small text-muted fw-bold">希望出發日期</label><input type="date" id="wish-date" class="form-control bg-light" required></div><div class="mb-4"><label class="small text-muted fw-bold">夢想潛水地點</label><input type="text" id="wish-place" class="form-control bg-light" placeholder="例如：馬爾代夫、沖繩..." autocapitalize="none" required></div><button class="btn btn-warning rounded-pill w-100 py-2 fs-5 text-white fw-bold shadow-sm" onclick="submitWish()"><i class="bi bi-send-fill me-2"></i>送出願望</button></div></div></div></div>
+  <div class="modal fade" id="eventDetailModal"><div class="modal-dialog modal-dialog-centered"><div class="modal-content rounded-4 border-0 shadow-lg"><div class="modal-header border-bottom-0"><h4 class="modal-title fw-bold text-primary" id="det-name"></h4><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="bg-light p-3 rounded-4 mb-3"><p class="mb-2"><i class="bi bi-calendar-event text-info me-2"></i><span id="det-date" class="fw-bold"></span></p><p class="mb-2"><i class="bi bi-geo-alt text-danger me-2"></i><span id="det-place" class="fw-bold"></span></p><p class="mb-0 fs-5"><i class="bi bi-cash-coin text-success me-2"></i>FPS / 現金優惠價：<span class="text-danger fw-bold">$<span id="det-price"></span></span></p></div><h6 class="fw-bold border-bottom pb-2">附加裝備與服務</h6><ul id="det-addons" class="text-muted small ps-3"></ul></div><div class="modal-footer border-top-0 pt-0"><button type="button" class="btn btn-primary rounded-pill w-100 py-2 fs-5" id="btn-go-book">我要報名</button></div></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const GAS_API_URL = 'https://script.google.com/macros/s/AKfycbxvAhRDbwSEQfE3BbqGRc-zXxX5-uOzylxksMi2fIyEiYiPedO5-Ukxx1qHVF1bVIXr/exec';
+    const FPS_ID = '63732441';
+
+    async function apiCall(action, args) {
+      const res = await fetch(GAS_API_URL, {
+        method: 'POST',
+        redirect: 'follow',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ action: action, args: args || [] })
+      });
+      const data = await res.json();
+      if (data && data.__apiError) throw new Error(data.__apiError);
+      return data;
+    }
+
+    var appData = {}, cart = JSON.parse(localStorage.getItem('chicky_cart')) || [], currentUser = null, isLoginMode = true;
+    var eventDetailModal, bookingModal, forgotModal, wishModal, paymentLayerModal;
+    cart = cart.map(function(i) { return { id: i.id, n: i.n, c: parseFloat(i.c) || 0, p: parseFloat(i.p) || 0, variant: i.variant || '', qty: parseInt(i.qty) || 1 }; });
+
+    document.addEventListener('DOMContentLoaded', async function() {
+      eventDetailModal = new bootstrap.Modal(document.getElementById('eventDetailModal'));
+      bookingModal = new bootstrap.Modal(document.getElementById('bookingModal'));
+      forgotModal = new bootstrap.Modal(document.getElementById('forgotPwdModal'));
+      wishModal = new bootstrap.Modal(document.getElementById('wishModal'));
+      paymentLayerModal = new bootstrap.Modal(document.getElementById('paymentLayerModal'));
+
+      var savedUser = localStorage.getItem('chicky_currentUser');
+      if (savedUser) {
+        currentUser = JSON.parse(savedUser);
+        applyLoggedInUI(currentUser);
+      }
+
+      var qs = new URLSearchParams(window.location.search);
+      var payOkId = qs.get('pay_ok') || '';
+      var paySig = qs.get('sig') || '';
+      var paySessionId = qs.get('session_id') || '';
+
+      if (payOkId && paySig) {
+        document.getElementById('loading-text').innerText = '✅ 正在向 Stripe 核實付款，請稍候...';
+        try {
+          var vRes = await apiCall('verifyAndPayOrder', [payOkId, paySig, paySessionId]);
+          document.getElementById('loading-text').innerHTML = vRes.success
+            ? '<span class="text-success fw-bold">🎉 付款驗證成功！訂單已更新為「已支付」。</span>'
+            : '<span class="text-danger">❌ 驗證失敗：' + vRes.message + '</span>';
+          if (currentUser) loadUserDashboard();
+        } catch (e) {
+          document.getElementById('loading-text').innerHTML = '<span class="text-danger">❌ 連線失敗：' + e.message + '</span>';
+        }
+        document.querySelector('.spinner-border').style.display = 'none';
+        document.getElementById('loading-close-btn').style.display = 'inline-block';
+        return;
+      }
+
+      try {
+        var initData = await apiCall('getAppInitialData', []);
+        document.getElementById('main-content-wrapper').style.display = 'block';
+        renderData(initData);
+        if (currentUser) loadUserDashboard();
+      } catch (err) {
+        document.getElementById('loading-spinner').style.display = 'none';
+        document.getElementById('main-content-wrapper').style.display = 'block';
+        alert('資料載入失敗：' + err.message);
+      }
+    });
+
+    function applyLoggedInUI(u) {
+      document.getElementById('auth-section').style.display = 'none';
+      document.getElementById('logged-in-section').style.display = 'block';
+      document.getElementById('display-user-name').innerText = u.name;
+      document.getElementById('nav-member-text').innerText = '會員中心';
+      var b = document.getElementById('display-user-status');
+      b.innerText = u.status;
+      b.className = u.status === 'Active' ? 'badge bg-success fs-6 ms-2 align-middle' : 'badge bg-warning text-dark fs-6 ms-2 align-middle';
+      document.getElementById('profile-name').value = u.name;
+      document.getElementById('profile-email').value = u.email;
+      document.getElementById('profile-level').value = u.diverLevel;
+      document.getElementById('profile-log').value = u.log || 0;
+      if (u.certUrl) document.getElementById('current-cert-preview').innerHTML = '<a href="' + formatImg(u.certUrl) + '" target="_blank" class="small text-primary text-decoration-none"><i class="bi bi-card-image me-1"></i>檢視目前證件</a>';
+      renderBuddies();
+    }
+
+    function formatImg(url) { if (!url) return ''; var m = url.match(/id=([a-zA-Z0-9_-]+)/); return m ? 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1000' : url; }
+    function generateFPSString(fpsId, amount) {
+      function pad(s) { var len = s.toString().length; return len < 10 ? '0' + len : len.toString(); }
+      function tlv(tag, val) { return tag + pad(val) + val; }
+      var accInfo = tlv('00', 'HK.COM.HKICL') + tlv('01', fpsId);
+      var str = tlv('00', '01') + tlv('01', '12') + tlv('26', accInfo) + tlv('52', '0000') + tlv('53', '344') + tlv('54', parseFloat(amount).toFixed(2)) + tlv('58', 'HK') + tlv('59', 'NA') + tlv('60', 'HK') + '6304';
+      var crc = 0xFFFF;
+      for (var i = 0; i < str.length; i++) { crc ^= (str.charCodeAt(i) << 8); for (var j = 0; j < 8; j++) { crc = (crc & 0x8000) !== 0 ? (crc << 1) ^ 0x1021 : (crc << 1); crc &= 0xFFFF; } }
+      return str + crc.toString(16).toUpperCase().padStart(4, '0');
+    }
+
+    function showPaymentLayer(orderId, total, method, stripeUrl) {
+      document.getElementById('pay-layer-order').innerText = orderId;
+      document.getElementById('pay-layer-total').innerText = '$' + total;
+      var html = '';
+      if (method === 'Stripe' && stripeUrl && stripeUrl !== 'undefined' && stripeUrl.trim() !== '') {
+        html = '<a href="' + stripeUrl + '" class="btn btn-primary rounded-pill w-100 fw-bold py-3 fs-5 shadow">💳 點擊前往 Stripe 安全支付</a>';
+      } else {
+        html = '<p class="fw-bold text-primary mb-1">📱 請使用轉數快 APP 掃碼付款</p><div id="pay-layer-qr" class="d-flex justify-content-center my-3 p-3 bg-white rounded-3 shadow-sm mx-auto" style="width:fit-content;"></div><p class="small text-muted mb-0">轉數快電話: ' + FPS_ID + '</p><p class="text-danger fw-bold small mt-2 bg-warning bg-opacity-25 py-2 rounded">⚠️ 備註請務必填寫: ' + orderId + '</p>';
+        setTimeout(function() { document.getElementById('pay-layer-qr').innerHTML = ''; new QRCode(document.getElementById('pay-layer-qr'), { text: generateFPSString(FPS_ID, total), width: 180, height: 180 }); }, 300);
+      }
+      document.getElementById('pay-layer-action').innerHTML = html;
+      paymentLayerModal.show();
+    }
+
+    function fileToBase64(file) {
+      return new Promise(function(resolve) {
+        if (!file) return resolve('');
+        var reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = function(e) {
+          var img = new Image();
+          img.onload = function() {
+            var canvas = document.createElement('canvas'), MAX_W = 1200, w = img.width, h = img.height;
+            if (w > MAX_W) { h = Math.round((h * MAX_W) / w); w = MAX_W; }
+            canvas.width = w; canvas.height = h;
+            canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+            resolve(canvas.toDataURL('image/jpeg', 0.7));
+          };
+          img.src = e.target.result;
+        };
+      });
+    }
+
+    function buildEventCardHtml(e) {
+      var badgeCls = e.Event_Type === '課程' ? 'bg-info text-dark' : 'bg-primary';
+      var compBadge = e.Complete_Date ? '<span class="badge bg-secondary px-3 py-2 fs-6 me-2">已完結</span>' : '';
+      return '<div class="card hover-card mb-3"><div class="card-body p-4 d-flex flex-column flex-md-row justify-content-between align-items-md-center"><div class="mb-3 mb-md-0"><h4 class="mb-2 fw-bold text-dark"><span class="badge ' + badgeCls + ' align-middle me-2 fs-6">' + (e.Event_Type || '活動') + '</span>' + e['Event Name'] + '</h4><div class="text-muted"><i class="bi bi-calendar3 text-primary"></i> ' + e.Date + ' &nbsp;|&nbsp; <i class="bi bi-geo-alt-fill text-danger"></i> ' + e.Place + ' &nbsp;|&nbsp; <span class="text-success fw-bold">現金優惠價 $' + e.Cash_Price + '</span></div></div><div class="text-md-end">' + compBadge + '<button class="btn btn-outline-primary rounded-pill px-4 fw-bold" onclick="showEventDetail(\'' + e.Event_ID + '\')">查看詳情</button></div></div></div>';
+    }
+
+    function renderData(data) {
+      document.getElementById('loading-spinner').style.display = 'none';
+      appData = data || {};
+      var ads = appData.ads || [], aims = appData.aims || [], events = appData.events || [], coursePackages = appData.coursePackages || [], topWishes = appData.topWishes || [], allWishes = appData.allWishes || [], products = appData.products || [];
+
+      document.getElementById('carousel-inner-container').innerHTML = ads.length ? ads.map(function(ad, i) { return '<div class="carousel-item ' + (i === 0 ? 'active' : '') + '"><img src="' + formatImg(ad.Image_URL) + '" class="d-block w-100 shadow-sm" alt="小雞歷奇潛水活動"></div>'; }).join('') : '<div class="carousel-item active"><div class="w-100 rounded-4 bg-light d-flex align-items-center justify-content-center" style="height:360px;"><h4 class="text-muted">歡迎來到小雞歷奇</h4></div></div>';
+      document.getElementById('aim-checkboxes').innerHTML = aims.map(function(aim) { return '<div class="form-check"><input class="form-check-input aim-cb" type="checkbox" value="' + aim + '"><label class="form-check-label small">' + aim + '</label></div>'; }).join('');
+
+      document.getElementById('home-courses-container').innerHTML = coursePackages.length ? coursePackages.slice(0, 3).map(function(c) {
+        return '<div class="col-md-6 col-lg-4"><div class="card hover-card h-100 overflow-hidden"><img src="' + formatImg(c.Image_URL) + '" class="card-img-top" style="aspect-ratio:16/10; object-fit:cover;" alt="' + c.Name + '"><div class="card-body p-4 d-flex flex-column"><div class="mb-2"><span class="badge bg-info text-dark">' + c.Category + '</span></div><h3 class="h5 fw-bold text-dark mb-2">' + c.Name + '</h3><p class="text-muted small mb-3 flex-grow-1">' + (c.Brief || '') + '</p><div class="mb-3"><span class="text-muted text-decoration-line-through small me-2">原價 $' + (c.Original_Price || c.Cash_Price) + '</span><span class="text-success fw-bold fs-5">現金優惠 $' + c.Cash_Price + '</span></div><div class="d-flex gap-2"><button class="btn btn-outline-primary rounded-pill flex-grow-1 btn-sm fw-bold" onclick="showPage(\'page-course-pkg\')">課程詳情</button><button class="btn btn-warning rounded-pill flex-grow-1 btn-sm fw-bold text-white" onclick="contactWaCourseById(\'' + c.CP_ID + '\')"><i class="bi bi-whatsapp me-1"></i>立即查詢</button></div></div></div></div>';
+      }).join('') : '<div class="col-12"><p class="text-muted">目前尚無課程套票</p></div>';
+
+      document.getElementById('home-events-container').innerHTML = events.length ? events.slice(0, 3).map(buildEventCardHtml).join('') : '<p class="text-muted">目前尚無活動</p>';
+      document.getElementById('events-container').innerHTML = events.length ? events.map(buildEventCardHtml).join('') : '<p class="text-muted py-3">目前尚無活動</p>';
+
+      document.getElementById('course-pkg-container').innerHTML = coursePackages.length ? coursePackages.map(function(c) {
+        return '<div class="col-12"><div class="card hover-card h-100 overflow-hidden"><div class="row g-0 h-100"><div class="col-md-5 d-flex align-items-center bg-light"><img src="' + formatImg(c.Image_URL) + '" class="img-fluid w-100" style="aspect-ratio: 2170/1380; object-fit: cover;" alt="' + c.Name + '"></div><div class="col-md-7"><div class="card-body p-4 p-md-5 d-flex flex-column h-100"><h3 class="card-title fw-bold" style="color: var(--primary-dark);"><span class="badge bg-info text-dark align-middle me-2 fs-6">' + c.Category + '</span>' + c.Name + '</h3><div class="mb-4 text-muted fs-5" style="white-space: pre-wrap;">' + (c.Brief || '') + '</div><h6 class="fw-bold border-bottom pb-2 mb-3 text-primary">課程內容</h6><div class="mb-4 small flex-grow-1 text-muted lh-lg" style="white-space: pre-wrap;">' + (c.Content || '') + '</div><div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mt-auto pt-3 border-top"><div class="mb-3 mb-md-0"><span class="text-muted text-decoration-line-through small me-3">原價: $' + (c.Original_Price || c.Cash_Price) + '</span><br><span class="text-success fw-bold fs-4 me-3">FPS/現金優惠價: $' + c.Cash_Price + '</span><span class="text-primary fw-bold bg-primary bg-opacity-10 px-3 py-1 rounded-pill mt-2 d-inline-block small">Stripe 信用卡價(+5%): $' + c.Promo_Price + '</span></div><button class="btn btn-warning rounded-pill fw-bold px-5 py-2 fs-5 shadow-sm text-white" onclick="contactWaCourseById(\'' + c.CP_ID + '\')"><i class="bi bi-whatsapp me-2"></i>我想報名</button></div></div></div></div></div></div>';
+      }).join('') : '<div class="col-12"><p class="text-muted text-center py-5">目前尚無課程或套票</p></div>';
+
+      document.getElementById('top-wishes-container').innerHTML = topWishes.length ? topWishes.map(function(w) { return '<div class="col-md-4"><div class="card hover-card h-100 border-start border-warning border-4"><div class="card-body p-4"><h4 class="fw-bold text-dark mb-3"><i class="bi bi-geo-alt-fill text-danger me-2"></i>' + w.Wish_place + '</h4><p class="text-muted mb-4"><i class="bi bi-calendar-event me-2"></i>' + w.Wish_Date + '</p><div class="d-flex justify-content-between align-items-center"><span class="badge bg-warning text-dark px-3 py-2 rounded-pill">獲 ' + (w.supportCount || 0) + ' 人支持</span><button class="btn btn-outline-primary rounded-pill fw-bold px-4" onclick="supportWish(\'' + w.Wish_ID + '\')">我也想去</button></div></div></div></div>'; }).join('') : '<p class="text-muted py-3">尚無願望</p>';
+      document.getElementById('all-wishes-container').innerHTML = allWishes.length ? allWishes.map(function(w) { return '<div class="col-md-4"><div class="card hover-card h-100"><div class="card-body p-4"><h5 class="fw-bold text-dark mb-2">' + w.Wish_place + '</h5><p class="small text-muted mb-4">' + w.Wish_Date + '</p><div class="d-flex justify-content-between align-items-center"><span class="badge bg-light text-primary border border-primary px-3 py-1 rounded-pill">支持度: ' + (w.supportCount || 0) + '</span><button class="btn btn-sm btn-outline-primary rounded-pill px-3" onclick="supportWish(\'' + w.Wish_ID + '\')">+1 想去</button></div></div></div></div>'; }).join('') : '<p class="text-muted py-3">尚無願望</p>';
+
+      document.getElementById('products-container').innerHTML = products.length ? products.map(function(p) {
+        var imgPart = p.Image_URL ? '<img src="' + formatImg(p.Image_URL) + '" class="card-img-top border-bottom" style="height:220px; object-fit:cover;" alt="' + p.Product_Name + '">' : '<div class="bg-light d-flex justify-content-center align-items-center border-bottom" style="height:220px;"><i class="bi bi-bag text-muted fs-1"></i></div>';
+        var descPart = p.Description ? '<p class="small text-muted mb-3">' + p.Description + '</p>' : '';
+        var varPart = '';
+        if (p.Variants && String(p.Variants).trim() !== '') {
+          var opts = String(p.Variants).split(',').map(function(v) { var tv = v.trim(); return tv ? '<option value="' + tv + '">' + tv + '</option>' : ''; }).join('');
+          varPart = '<div class="mb-3"><label class="small text-muted fw-bold mb-1">選擇規格：</label><select class="form-select form-select-sm bg-light" id="var-' + p.Product_ID + '">' + opts + '</select></div>';
+        }
+        return '<div class="col-md-6 col-lg-4"><div class="card hover-card h-100 overflow-hidden">' + imgPart + '<div class="card-body p-4 d-flex flex-column"><h5 class="card-title fw-bold text-dark mb-2">' + p.Product_Name + '</h5>' + descPart + varPart + '<p class="mb-1"><span class="text-muted text-decoration-line-through small">正價: $' + (p.Original_Price || p.Cash_Price) + '</span></p><div class="mb-3"><div class="text-success fw-bold fs-5">FPS/現金優惠: $' + p.Cash_Price + '</div><div class="text-primary small fw-bold">Stripe 信用卡(+5%): $' + p.Promo_Price + '</div></div><button class="btn btn-primary rounded-pill w-100 mt-auto fw-bold" onclick="addToCartById(\'' + p.Product_ID + '\')"><i class="bi bi-cart-plus me-1"></i>加入購物車</button></div></div></div>';
+      }).join('') : '<p class="text-muted py-3">尚無商品</p>';
+
+      updateCartUI();
+      showPage('page-home');
+    }
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page-section').forEach(function(s) { s.classList.remove('active'); });
+      var t = document.getElementById(pageId); if (t) t.classList.add('active');
+      document.querySelectorAll('.navbar-nav .nav-link').forEach(function(l) { l.classList.remove('active'); });
+      var m = { 'page-home': 'nav-home', 'page-event': 'nav-event', 'page-course-pkg': 'nav-course-pkg', 'page-wish': 'nav-wish', 'page-shop': 'nav-shop' };
+      if (m[pageId] && document.getElementById(m[pageId])) document.getElementById(m[pageId]).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function switchTab(tabId) {
+      document.querySelectorAll('.member-tab-content').forEach(function(t) { t.classList.remove('active'); });
+      var t = document.getElementById(tabId); if (t) t.classList.add('active');
+      document.querySelectorAll('.list-group-item').forEach(function(b) { b.classList.toggle('active', b.getAttribute('data-tab') === tabId); });
+    }
+    function toggleCertUpload(sId, dId) { document.getElementById(dId).style.display = document.getElementById(sId).value === '沒有牌照' ? 'none' : 'block'; }
+    function toggleAuthMode() {
+      isLoginMode = !isLoginMode;
+      document.getElementById('auth-title').innerText = isLoginMode ? '歡迎回來，潛水員！' : '註冊成為新潛伴';
+      document.getElementById('auth-submit-btn').innerText = isLoginMode ? '登入' : '立即註冊';
+      document.getElementById('register-fields').style.display = isLoginMode ? 'none' : 'block';
+      document.getElementById('login-extra').style.display = isLoginMode ? 'block' : 'none';
+      document.getElementById('auth-name').required = !isLoginMode;
+      document.getElementById('auth-toggle-btn').innerText = isLoginMode ? '立即註冊' : '返回登入';
+    }
+    function contactWaCourseById(cpId) {
+      var c = (appData.coursePackages || []).find(function(x) { return x.CP_ID === cpId; }); if (!c) return;
+      window.open('https://wa.me/85260147893?text=' + encodeURIComponent('我有興趣報名：' + c.Name + ' (FPS/現金優惠價: $' + c.Cash_Price + ')'), '_blank');
+    }
+
+    async function handleAuth() {
+      var btn = document.getElementById('auth-submit-btn'); btn.disabled = true; btn.innerText = '連線中...';
+      var phone = document.getElementById('auth-phone').value, pwd = document.getElementById('auth-password').value;
+      try {
+        if (isLoginMode) {
+          var res = await apiCall('loginUser', [phone, pwd]);
+          if (res.success) { currentUser = res; localStorage.setItem('chicky_currentUser', JSON.stringify(res)); applyLoggedInUI(res); loadUserDashboard(); }
+          else alert(res.message);
+        } else {
+          var aims = Array.from(document.querySelectorAll('.aim-cb:checked')).map(function(cb) { return cb.value; });
+          var certBase64 = await fileToBase64(document.getElementById('auth-cert').files[0]);
+          var r = await apiCall('registerUser', [{ phone: phone, password: pwd, name: document.getElementById('auth-name').value, dob: document.getElementById('auth-dob').value, email: document.getElementById('auth-email').value, sex: document.getElementById('auth-sex').value, diverLevel: document.getElementById('auth-level').value, aims: aims, log: document.getElementById('auth-log').value || 0, certBase64: certBase64 }]);
+          alert(r.message); if (r.success) toggleAuthMode();
+        }
+      } catch (e) { alert('操作失敗：' + e.message); }
+      btn.disabled = false; btn.innerText = isLoginMode ? '登入' : '立即註冊';
+    }
+
+    async function updateProfile() {
+      var btn = document.getElementById('btn-update-profile'); btn.disabled = true; btn.innerText = '上傳中...';
+      try {
+        var certBase64 = await fileToBase64(document.getElementById('profile-cert').files[0]);
+        var res = await apiCall('updateMemberProfile', [currentUser.memberId, { name: document.getElementById('profile-name').value, email: document.getElementById('profile-email').value, diverLevel: document.getElementById('profile-level').value, log: document.getElementById('profile-log').value || 0, certBase64: certBase64 }]);
+        alert(res.message);
+      } catch (e) { alert(e.message); }
+      btn.disabled = false; btn.innerText = '儲存修改';
+    }
+
+    function renderBuddies() {
+      if (!currentUser.buddies) currentUser.buddies = [];
+      document.getElementById('buddies-list-container').innerHTML = currentUser.buddies.length ? currentUser.buddies.map(function(b, i) {
+        return '<div class="d-flex justify-content-between align-items-center bg-light p-3 rounded-3 mb-2 border"><div><strong>' + b.name + '</strong> <span class="badge bg-info text-dark ms-2">' + b.level + '</span></div><div>' + (b.certUrl ? '<a href="' + formatImg(b.certUrl) + '" target="_blank" class="btn btn-sm btn-outline-primary rounded-pill px-3 me-2">證件</a>' : '') + '<button class="btn btn-sm btn-outline-danger rounded-pill px-3" onclick="removeBuddy(' + i + ')">移除</button></div></div>';
+      }).join('') : '<p class="text-muted small text-center p-3 border rounded">尚無潛伴資料</p>';
+    }
+    async function addBuddy() {
+      var n = document.getElementById('bd-name').value, l = document.getElementById('bd-level').value, f = document.getElementById('bd-cert').files[0];
+      if (!n) return alert('請輸入潛伴姓名！');
+      var btn = document.getElementById('btn-add-buddy'); btn.disabled = true; btn.innerText = '處理中...';
+      try {
+        var b64 = await fileToBase64(f);
+        currentUser.buddies.push({ name: n, level: l, certBase64: b64 });
+        var res = await apiCall('saveMemberBuddies', [currentUser.memberId, currentUser.buddies]);
+        if (res.success) { currentUser.buddies = res.buddies; localStorage.setItem('chicky_currentUser', JSON.stringify(currentUser)); document.getElementById('bd-name').value = ''; document.getElementById('bd-level').value = ''; document.getElementById('bd-cert').value = ''; renderBuddies(); alert('潛伴已新增！'); }
+        else alert(res.message);
+      } catch (e) { alert(e.message); }
+      btn.disabled = false; btn.innerText = '加入名單';
+    }
+    async function removeBuddy(idx) {
+      if (!confirm('確定要移除此潛伴？')) return;
+      currentUser.buddies.splice(idx, 1);
+      var res = await apiCall('saveMemberBuddies', [currentUser.memberId, currentUser.buddies]);
+      if (res.success) { currentUser.buddies = res.buddies; localStorage.setItem('chicky_currentUser', JSON.stringify(currentUser)); renderBuddies(); }
+    }
+
+    async function loadUserDashboard() {
+      if (!currentUser) return;
+      try {
+        var data = await apiCall('getUserDashboardData', [currentUser.memberId]);
+        document.getElementById('user-orders-table').innerHTML = data.orders.length ? data.orders.map(function(o) {
+          var btnHtml = '';
+          if (o.Status === '待支付' || o.Status === 'Pending') btnHtml = '<button class="btn btn-sm btn-warning rounded-pill px-3 fw-bold text-dark" onclick="showPaymentLayer(\'' + o.Order_ID + '\', \'' + o.Total_Price + '\', \'' + o.Pay_Method + '\', \'' + o.Stripe_URL + '\')">立即付款</button>';
+          else if (o.Status === '已發貨' || o.Status === '已出貨') btnHtml = '<button class="btn btn-sm btn-success rounded-pill px-3 fw-bold" onclick="userConfirmReceipt(\'' + o.Order_ID + '\')">確認收貨</button>';
+          return '<tr><td class="ps-4 fw-bold text-secondary">' + o.Order_ID + '</td><td>' + (o.Event_ID === '商品購買' ? '<span class="badge bg-secondary">商品</span>' : '<span class="badge bg-primary">活動</span>') + '</td><td class="fw-bold text-danger">$' + o.Total_Price + '</td><td><span class="badge rounded-pill bg-secondary">' + o.Status + '</span></td><td class="pe-4">' + btnHtml + '</td></tr>';
+        }).join('') : '<tr><td colspan="5" class="text-center py-4 text-muted">尚無任何訂單紀錄</td></tr>';
+      } catch (e) { console.error(e); }
+    }
+
+    async function userConfirmReceipt(orderId) { if (!confirm('確認已經收到商品了嗎？')) return; var res = await apiCall('confirmReceiptUser', [currentUser.memberId, orderId]); alert(res.message); if (res.success) loadUserDashboard(); }
+    async function submitForgotPassword() { var btn = document.getElementById('btn-forgot'); btn.disabled = true; var r = await apiCall('forgotPassword', [document.getElementById('forgot-phone').value]); alert(r.message); btn.disabled = false; if (r.success) forgotModal.hide(); }
+    function openWishModal() { if (!currentUser) { alert('請先登入！'); showPage('page-member'); return; } wishModal.show(); }
+    async function submitWish() { var r = await apiCall('createWish', [currentUser.memberId, document.getElementById('wish-date').value, document.getElementById('wish-place').value]); alert(r.message); wishModal.hide(); renderData(await apiCall('getAppInitialData', [])); }
+    async function supportWish(wishId) { if (!currentUser) { alert('請先登入！'); showPage('page-member'); return; } var r = await apiCall('supportWishAction', [currentUser.memberId, wishId]); alert(r.message); if (r.success) renderData(await apiCall('getAppInitialData', [])); }
+
+    function showEventDetail(id) {
+      var e = appData.events.find(function(x) { return x.Event_ID === id; });
+      document.getElementById('det-name').innerText = e['Event Name'];
+      document.getElementById('det-date').innerText = e.Date;
+      document.getElementById('det-place').innerText = e.Place;
+      document.getElementById('det-price').innerText = e.Cash_Price;
+      var adHtml = '';
+      for (var i = 1; i <= 5; i++) { if (e['Addon_' + i + '_Name']) adHtml += '<li>' + e['Addon_' + i + '_Name'] + ' (+$' + e['Addon_' + i + '_Price'] + ')</li>'; }
+      document.getElementById('det-addons').innerHTML = adHtml || '<li class="text-muted">無附加項目</li>';
+      var goBtn = document.getElementById('btn-go-book');
+      goBtn.disabled = !!e.Complete_Date; goBtn.innerText = e.Complete_Date ? '活動已完結' : '我要報名';
+      goBtn.onclick = function() { eventDetailModal.hide(); openBookingModal(id); };
+      eventDetailModal.show();
+    }
+    function openBookingModal(id) {
+      if (!currentUser) { alert('請先登入！'); showPage('page-member'); return; }
+      var e = appData.events.find(function(x) { return x.Event_ID === id; });
+      if (e.Event_Type === '活動' && currentUser.status === '待核實') return alert('您的帳號待核實，請等待審批。');
+      document.getElementById('booking-event-id').value = id;
+      var adHtml = '';
+      for (var i = 1; i <= 5; i++) {
+        if (e['Addon_' + i + '_Name']) adHtml += '<div class="d-flex justify-content-between align-items-center mb-2"><span>' + e['Addon_' + i + '_Name'] + ' (+$' + e['Addon_' + i + '_Price'] + ')</span><input type="number" class="form-control form-control-sm text-center addon-qty" style="width:80px;" data-name="' + e['Addon_' + i + '_Name'] + '" data-price="' + e['Addon_' + i + '_Price'] + '" min="0" value="0" onchange="calcTotal()"></div>';
+      }
+      document.getElementById('booking-addons-container').innerHTML = adHtml || '<p class="small text-muted mb-0">無附加項目</p>';
+      document.getElementById('booking-buddies-container').innerHTML = (currentUser.buddies && currentUser.buddies.length) ? currentUser.buddies.map(function(b, i) { return '<div class="form-check mb-1"><input class="form-check-input buddy-cb" type="checkbox" data-idx="' + i + '" onchange="calcTotal()" id="bd-cb-' + i + '"><label class="form-check-label" for="bd-cb-' + i + '">' + b.name + ' (' + b.level + ')</label></div>'; }).join('') : '<p class="small text-muted mb-0">無潛伴紀錄</p>';
+      calcTotal(); bookingModal.show();
+    }
+    function calcTotal() {
+      var ev = appData.events.find(function(x) { return x.Event_ID === document.getElementById('booking-event-id').value; });
+      var total = (parseFloat(ev.Cash_Price) || 0) * (1 + document.querySelectorAll('.buddy-cb:checked').length);
+      document.querySelectorAll('.addon-qty').forEach(function(input) { total += parseFloat(input.dataset.price) * Math.max(0, parseInt(input.value || 0)); });
+      if (document.getElementById('event-pay-method').value === 'Stripe') total *= 1.05;
+      document.getElementById('booking-total-price').innerText = '$' + total.toFixed(1).replace('.0', '');
+    }
+    async function submitBooking() {
+      var id = document.getElementById('booking-event-id').value, btn = document.getElementById('btn-submit-booking'), method = document.getElementById('event-pay-method').value;
+      btn.disabled = true; btn.innerText = '處理中...';
+      var selBuddies = [], selAddons = [];
+      document.querySelectorAll('.buddy-cb:checked').forEach(function(cb) { selBuddies.push(currentUser.buddies[cb.dataset.idx]); });
+      document.querySelectorAll('.addon-qty').forEach(function(input) { var q = Math.max(0, parseInt(input.value || 0)); if (q > 0) selAddons.push({ name: input.dataset.name, qty: q }); });
+      try {
+        var r = await apiCall('bookEvent', [currentUser.memberId, id, { buddies: selBuddies, addons: selAddons }, method]);
+        if (r.success) { bookingModal.hide(); loadUserDashboard(); showPaymentLayer(r.orderId, r.totalPrice, method, r.stripeUrl); }
+        else alert('❌ ' + r.message);
+      } catch (e) { alert('❌ ' + e.message); }
+      btn.disabled = false; btn.innerText = '建立訂單';
+    }
+    function logoutUser() { localStorage.removeItem('chicky_currentUser'); window.location.reload(); }
+    function addToCartById(prodId) {
+      var p = (appData.products || []).find(function(x) { return x.Product_ID === prodId; }); if (!p) return;
+      var varSel = document.getElementById('var-' + prodId), variant = varSel ? varSel.value : '';
+      var existing = cart.find(function(item) { return item.id === prodId && item.variant === variant; });
+      if (existing) existing.qty += 1; else cart.push({ id: p.Product_ID, n: p.Product_Name, c: parseFloat(p.Cash_Price) || 0, p: parseFloat(p.Promo_Price) || 0, variant: variant, qty: 1 });
+      localStorage.setItem('chicky_cart', JSON.stringify(cart)); updateCartUI();
+      var toast = document.createElement('div'); toast.className = 'position-fixed bottom-0 start-50 translate-middle-x p-3'; toast.style.zIndex = 1050;
+      toast.innerHTML = '<div class="toast show text-white bg-success border-0 rounded-pill"><div class="toast-body fw-bold px-4">已加入購物車！</div></div>';
+      document.body.appendChild(toast); setTimeout(function() { toast.remove(); }, 1800);
+    }
+    function changeCartQty(idx, delta) { if (!cart[idx]) return; cart[idx].qty += delta; if (cart[idx].qty <= 0) cart.splice(idx, 1); localStorage.setItem('chicky_cart', JSON.stringify(cart)); updateCartUI(); }
+    function updateCartUI() {
+      var totalCount = 0, tc = 0, tp = 0;
+      document.getElementById('cart-items-container').innerHTML = cart.map(function(i, x) {
+        totalCount += i.qty; tc += i.c * i.qty; tp += i.p * i.qty;
+        return '<div class="d-flex justify-content-between align-items-center mb-3 bg-light p-3 rounded-3"><div><strong>' + i.n + '</strong>' + (i.variant ? ' <span class="badge bg-info text-dark">' + i.variant + '</span>' : '') + '<br><small class="text-success fw-bold">現金 $' + i.c + '</small></div><div class="d-flex align-items-center gap-1"><button class="btn btn-sm btn-outline-secondary rounded-circle px-2 py-0" onclick="changeCartQty(' + x + ', -1)">-</button><span class="fw-bold px-2">' + i.qty + '</span><button class="btn btn-sm btn-outline-secondary rounded-circle px-2 py-0" onclick="changeCartQty(' + x + ', 1)">+</button></div></div>';
+      }).join('') || '<div class="text-center mt-5 text-muted">購物車目前是空的</div>';
+      document.getElementById('cart-count').innerText = totalCount;
+      document.getElementById('cart-total-cash').innerText = '$' + tc.toFixed(1).replace('.0', '');
+      document.getElementById('cart-total-promo').innerText = '$' + tp.toFixed(1).replace('.0', '');
+      updateCartFinalTotal();
+    }
+    function updateCartFinalTotal() {
+      var m = document.getElementById('cart-pay-method').value;
+      document.getElementById('cart-final-pay').innerText = m === 'Stripe' ? document.getElementById('cart-total-promo').innerText : document.getElementById('cart-total-cash').innerText;
+    }
+    async function checkoutShop() {
+      if (!currentUser) { alert('結帳前請先登入！'); bootstrap.Offcanvas.getInstance(document.getElementById('cartOffcanvas')).hide(); showPage('page-member'); return; }
+      if (cart.length === 0) return;
+      var btn = document.getElementById('btn-checkout'), method = document.getElementById('cart-pay-method').value;
+      btn.disabled = true; btn.innerText = '建立訂單中...';
+      try {
+        var res = await apiCall('checkoutShopOrder', [currentUser.memberId, cart, method]);
+        if (res.success) { cart = []; localStorage.removeItem('chicky_cart'); updateCartUI(); bootstrap.Offcanvas.getInstance(document.getElementById('cartOffcanvas')).hide(); loadUserDashboard(); showPaymentLayer(res.orderId, res.totalPrice, method, res.stripeUrl); }
+        else alert('❌ ' + res.message);
+      } catch (e) { alert('❌ ' + e.message); }
+      btn.disabled = false; btn.innerText = '確認送出訂單';
+    }
+  </script>
+</body>
+</html>
